@@ -4,8 +4,8 @@ tier: public
 quality_gate: npm run check
 ci_workflow: ci.yml
 hooks: pre-push
-last_commit: 2026-11-28
-stocktake_date: 2026-10-11
+last_commit: 2026-12-12
+stocktake_date: 2026-12-12
 known_risks: [dependabot-pr-backlog]
 ---
 
